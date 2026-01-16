@@ -5,7 +5,6 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:http/http.dart' as http;
 import 'package:news_app/models/news_response_model.dart';
 
-
 class NewsService {
   Future<NewsResponseModel> getTopHeadlines() async {
     final apiKey = dotenv.env['NEWS_API_KEY'];

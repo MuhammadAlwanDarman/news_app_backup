@@ -5,7 +5,6 @@ import 'package:get/state_manager.dart';
 import 'package:news_app/models/news_response_model.dart';
 import 'package:news_app/services/news_service.dart';
 
-
 class NewsController extends GetxController {
   final NewsService service = NewsService();
 
