@@ -1,21 +1,21 @@
 import 'dart:convert';
 
-class NewsResponseModel {
+class NewsResponseModels {
     String? status;
     int? totalResults;
     List<Article>? articles;
 
-    NewsResponseModel({
+    NewsResponseModels({
         this.status,
         this.totalResults,
         this.articles,
     });
 
-    factory NewsResponseModel.fromJson(String str) => NewsResponseModel.fromMap(json.decode(str));
+    factory NewsResponseModels.fromJson(String str) => NewsResponseModels.fromMap(json.decode(str));
 
     String toJson() => json.encode(toMap());
 
-    factory NewsResponseModel.fromMap(Map<String, dynamic> json) => NewsResponseModel(
+    factory NewsResponseModels.fromMap(Map<String, dynamic> json) => NewsResponseModels(
         status: json["status"],
         totalResults: json["totalResults"],
         articles: json["articles"] == null ? [] : List<Article>.from(json["articles"]!.map((x) => Article.fromMap(x))),

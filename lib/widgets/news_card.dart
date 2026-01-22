@@ -61,12 +61,7 @@ class NewsCard extends StatelessWidget {
                     ),
               Row(
                 children: [
-                  Container(
-                    padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                    decoration: BoxDecoration(
-                      color: AppColors.primary.withOpacity(0.2),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
+                  Expanded(
                     child: Text(
                       articles.source?.name ?? '404 | not found',
                       style: TextStyle(
