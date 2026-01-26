@@ -1,16 +1,19 @@
 # news_app_backup
 
-A new Flutter project.
+Project ini dibuat untuk IDN sebagai materi pembelajaran dikelas dalam pemahaman pembuatan aplikasi Mobile menggunakan flutter
 
-## Getting Started
+## Tentang Project
 
-This project is a starting point for a Flutter application.
+ini adalah aplikasi NewsApp yang menggunakan API public dari https://newsapi.org/.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+##Teach Stack 
+Framework dart untuk pengembangan aplikasi sebuah
+platfrom mobile 
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+##Library
+Berikut library yang digunakan di project ini
+-http
+-get
+-flutter
+-
